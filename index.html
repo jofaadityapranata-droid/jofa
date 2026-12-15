@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Jofa Aditya Pranata</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --accent: #2ea043;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --border: #30363d;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+        }
+        header {
+            background: linear-gradient(135deg, #132a1c, #0d1117);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 2px solid var(--accent);
+        }
+        header h1 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        header p {
+            color: var(--accent);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .content {
+            padding: 30px;
+        }
+        section {
+            margin-bottom: 28px;
+        }
+        section:last-child {
+            margin-bottom: 0;
+        }
+        h2 {
+            font-size: 1.25rem;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 10px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .info-grid span strong {
+            color: var(--text-main);
+        }
+        .item {
+            margin-bottom: 15px;
+        }
+        .item h3 {
+            font-size: 1.05rem;
+            color: #ffffff;
+        }
+        .item .date {
+            font-size: 0.85rem;
+            color: var(--accent);
+            margin-bottom: 4px;
+        }
+        .item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: rgba(46, 160, 67, 0.15);
+            color: #3fb950;
+            border: 1px solid rgba(46, 160, 67, 0.4);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+            background: #0d1117;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Jofa Aditya Pranata</h1>
+        <p>Network Engineering & Web Development Enthusiast</p>
+    </header>
+
+    <div class="content">
+        <section>
+            <h2>Tentang Saya</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+                Pelajar jurusan Teknik Komputer dan Jaringan (TKJ) yang antusias di bidang administrasi jaringan, konfigurasi router, serta pengembangan web dasar. Terbiasa belajar mandiri dan menyelesaikan proyek teknis secara kreatif.
+            </p>
+        </section>
+
+        <section>
+            <h2>Data Diri</h2>
+            <div class="info-grid">
+                <span><strong>Domisili:</strong> Blitar, Jawa Timur</span>
+                <span><strong>Email:</strong> jofa.aditya@example.com</span>
+                <span><strong>Telepon:</strong> +62 812-3456-7890</span>
+                <span><strong>GitHub:</strong> github.com/jofaaditya</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Pendidikan</h2>
+            <div class="item">
+                <h3>SMK Islam 1 Blitar</h3>
+                <div class="date">2024 - 2027 | Teknik Komputer dan Jaringan (TKJ)</div>
+                <p>Mempelajari instalasi jaringan LAN/WAN, konfigurasi MikroTik, Cisco Packet Tracer, administrasi server Linux, dan pemrograman web dasar.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Pengalaman Praktik</h2>
+            <div class="item">
+                <h3>Praktik Kerja Lapangan (PKL) - Teknisi Jaringan</h3>
+                <div class="date">2026</div>
+                <p>Melakukan instalasi kabel fiber optik, konfigurasi dasar internet MikroTik, manajemen Hotspot WiFi, serta pengaturan Access Point.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Keahlian & Hobi</h2>
+            <div class="skills">
+                <span class="skill-tag">MikroTik RouterOS</span>
+                <span class="skill-tag">Cisco Packet Tracer</span>
+                <span class="skill-tag">HTML & CSS</span>
+                <span class="skill-tag">Desain Grafis</span>
+                <span class="skill-tag">Linux Dasar</span>
+                <span class="skill-tag">Bersepeda & Memancing</span>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 Jofa Aditya Pranata. Dibuat untuk tugas pemrograman web.
+    </footer>
+</div>
+
+</body>
+</html>
