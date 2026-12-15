@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum Vitae Jofa Aditya Pranata">
+  <title>CV | Jofa Aditya Pranata</title>
+  <style>
+    :root {
+      --bg: #080d0b;
+      --panel: #111a15;
+      --panel-light: #17241c;
+      --green: #37d67a;
+      --green-soft: #9af0ba;
+      --text: #f2f7f3;
+      --muted: #a6b5aa;
+      --line: rgba(154, 240, 186, .17);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at 85% 5%, #153323 0, transparent 28%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1000px, 90%); margin: auto; }
+    header { padding: 22px 0; border-bottom: 1px solid var(--line); }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: 1px; color: var(--green); }
+    .nav-links { display: flex; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .nav-links a:hover { color: var(--green); }
+    .hero { padding: 85px 0 70px; display: grid; grid-template-columns: 1.4fr .8fr; gap: 45px; align-items: center; }
+    .eyebrow { color: var(--green); text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: bold; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.7rem); line-height: 1.08; margin: 14px 0 20px; }
+    h1 span { color: var(--green); }
+    .intro { max-width: 600px; color: var(--muted); font-size: 1.05rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { padding: 11px 19px; border-radius: 8px; font-weight: bold; border: 1px solid var(--green); }
+    .btn.primary { background: var(--green); color: #06110a; }
+    .btn.secondary { color: var(--green-soft); }
+    .profile-card { background: linear-gradient(145deg, var(--panel-light), var(--panel)); padding: 28px; border: 1px solid var(--line); border-radius: 18px; text-align: center; box-shadow: 0 18px 55px #0005; }
+    .avatar { width: 145px; height: 145px; margin: 0 auto 18px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(145deg, #37d67a, #12552f); color: #06110a; font-size: 3rem; font-weight: 900; border: 5px solid #ffffff12; }
+    .profile-card h2 { font-size: 1.3rem; }
+    .profile-card p { color: var(--muted); font-size: .9rem; }
+    section { padding: 38px 0; }
+    .section-title { font-size: 1.8rem; margin-bottom: 22px; }
+    .section-title span { color: var(--green); }
+    .about, .item, .skill { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+    .about { color: var(--muted); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .item h3 { color: var(--green-soft); margin-bottom: 5px; }
+    .item p, .item li { color: var(--muted); }
+    .item ul { padding-left: 20px; margin-top: 8px; }
+    .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .skill { text-align: center; color: var(--green-soft); font-weight: bold; }
+    .contact { background: linear-gradient(120deg, #12301f, #111a15); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+    .contact p { color: var(--muted); }
+    footer { margin-top: 55px; border-top: 1px solid var(--line); padding: 25px 0; color: var(--muted); text-align: center; font-size: .85rem; }
+    @media (max-width: 700px) {
+      .hero { grid-template-columns: 1fr; padding-top: 55px; gap: 28px; }
+      .profile-card { max-width: 390px; }
+      .two-col { grid-template-columns: 1fr; }
+      .skills { grid-template-columns: 1fr; }
+      .nav-links { gap: 12px; font-size: .8rem; }
+    }
+    @media (max-width: 420px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      .nav-links { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#home">JOFA.DEV</a>
+        <div class="nav-links">
+          <a href="#about">Tentang</a>
+          <a href="#education">Pendidikan</a>
+          <a href="#skills">Keahlian</a>
+          <a href="#contact">Kontak</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h1>Halo, saya<br><span>Jofa Aditya Pranata.</span></h1>
+        <p class="intro">Pelajar yang tertarik pada teknologi, pemrograman, dan desain kreatif. Saya senang mempelajari hal baru, mengembangkan kemampuan, serta mencoba berbagai proyek untuk menambah pengalaman.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#contact">Hubungi Saya</a>
+          <a class="btn secondary" href="#about">Lihat Profil</a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="avatar">JA</div>
+        <h2>Jofa Aditya Pranata</h2>
+        <p>Pelajar | Calon Web Developer</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">Tentang <span>Saya</span></h2>
+      <div class="about">
+        Saya adalah siswa SMK yang memiliki minat pada bidang Teknik Komputer dan Jaringan serta pengembangan web. Saya memiliki semangat belajar, mampu bekerja secara mandiri maupun dalam tim, dan berusaha menyelesaikan tugas dengan teliti dan bertanggung jawab.
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Riwayat <span>Pendidikan</span></h2>
+      <div class="item">
+        <h3>SMK – Teknik Komputer dan Jaringan (TKJ)</h3>
+        <p>2024 – Sekarang</p>
+        <p>Mempelajari dasar jaringan komputer, konfigurasi perangkat jaringan, sistem operasi, dan dasar pemrograman web.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Keahlian <span>Utama</span></h2>
+      <div class="skills">
+        <div class="skill">Pemrograman Dasar</div>
+        <div class="skill">Desain Grafis</div>
+        <div class="skill">Menggambar & Melukis</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Pengalaman & <span>Aktivitas</span></h2>
+      <div class="two-col">
+        <div class="item">
+          <h3>Proyek Pembelajaran</h3>
+          <p>Membuat halaman website sederhana menggunakan HTML dan CSS serta berlatih konfigurasi jaringan komputer.</p>
+        </div>
+        <div class="item">
+          <h3>Minat dan Hobi</h3>
+          <ul>
+            <li>Bersepeda</li>
+            <li>Olahraga</li>
+            <li>Memancing</li>
+            <li>Eksplorasi teknologi baru</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Informasi <span>Kontak</span></h2>
+      <div class="contact">
+        <p><strong>Nama:</strong> Jofa Aditya Pranata</p>
+        <p><strong>Email:</strong> emailanda@example.com</p>
+        <p><strong>Domisili:</strong> Blitar, Jawa Timur</p>
+        <p style="margin-top:10px;font-size:.85rem">Ganti email contoh di atas dengan alamat email yang ingin ditampilkan.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Jofa Aditya Pranata · Dibuat dengan HTML & CSS</div>
+  </footer>
+</body>
+</html>
